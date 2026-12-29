@@ -63,7 +63,7 @@ public enum ExtensionPropertyKey implements PropertyKey {
     COLUMN_AGG_DESC("column_agg_desc"),
 
     /**
-     * colum  check
+     * column  check
      */
     COLUMN_CHECK("column_check"),
 

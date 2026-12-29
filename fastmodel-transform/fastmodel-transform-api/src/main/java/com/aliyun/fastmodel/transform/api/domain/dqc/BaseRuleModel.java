@@ -109,7 +109,7 @@ public class BaseRuleModel implements DomainObject {
      */
     private Integer warningThreshold;
     /**
-     * crital
+     * critical
      */
     private Integer criticalThreshold;
 

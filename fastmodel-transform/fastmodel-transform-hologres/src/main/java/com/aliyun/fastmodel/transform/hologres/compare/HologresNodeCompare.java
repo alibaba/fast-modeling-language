@@ -36,6 +36,6 @@ public class HologresNodeCompare implements NodeCompare {
 
     @Override
     public CompareResult compareResult(DialectNode before, DialectNode after, CompareContext context) {
-        throw new UnsupportedOperationException("unsupport hologres compare");
+        throw new UnsupportedOperationException("unsupported hologres compare");
     }
 }

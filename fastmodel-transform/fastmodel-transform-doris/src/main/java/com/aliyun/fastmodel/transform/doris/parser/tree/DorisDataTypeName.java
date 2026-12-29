@@ -39,7 +39,7 @@ public enum DorisDataTypeName implements ISimpleDataTypeName {
     SIGNED_INTEGER("SIGNED INTEGER", Dimension.ZERO, SimpleDataTypeName.NUMBER),
 
     /**
-     * unsiged integer
+     * unsigned integer
      */
     UNSIGNED_INTEGER("UNSIGNED INTEGER", Dimension.ZERO, SimpleDataTypeName.NUMBER),
 

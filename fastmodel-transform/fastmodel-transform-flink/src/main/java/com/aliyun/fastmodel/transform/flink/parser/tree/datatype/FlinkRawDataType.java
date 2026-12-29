@@ -41,7 +41,7 @@ import org.apache.commons.lang3.StringUtils;
 public class FlinkRawDataType extends BaseDataType {
 
     /**
-     * row data type qulifiedname
+     * row data type qualified name
      */
     private final List<QualifiedName> qualifiedNames;
 

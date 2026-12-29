@@ -45,7 +45,7 @@ public class HologresRowDataType extends BaseDataType {
     ;
 
     /**
-     * row data type qulifiedname
+     * row data type qualified name
      */
     private final QualifiedName qualifiedName;
 

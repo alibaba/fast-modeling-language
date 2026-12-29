@@ -310,7 +310,7 @@ public class HologresAstBuilder extends HologreSQLParserBaseVisitor<Node> {
             list = toColumnDef(opt_dynamic_table_opt_column_listContext.dynamic_table_opt_column_list());
         }
 
-        // paritition by
+        // partition by
         OptpartitionspecContext optpartitionspec = target.optpartitionspec();
         PartitionedBy partitionedBy = toPartitionBy(optpartitionspec);
 

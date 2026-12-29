@@ -5,7 +5,7 @@ import com.aliyun.fastmodel.transform.mc.format.MaxComputePropertyKey;
 import org.apache.commons.lang3.BooleanUtils;
 
 /**
- * trnsactional
+ * transactional
  *
  * @author panguanjing
  * @date 2023/2/19
