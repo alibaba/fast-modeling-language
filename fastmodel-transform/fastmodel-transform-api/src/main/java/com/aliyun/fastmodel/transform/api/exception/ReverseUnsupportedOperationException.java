@@ -19,7 +19,7 @@ package com.aliyun.fastmodel.transform.api.exception;
 import lombok.Getter;
 
 /**
- * Reverse Unsupport Exception
+ * Reverse Unsupported Exception
  *
  * @author panguanjing
  * @date 2022/1/3

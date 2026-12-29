@@ -73,7 +73,7 @@ public class CommandVisitor extends AstBuilder {
         if (dialectOptionsContext != null) {
             identifier = (Identifier)visit(dialectOptionsContext.identifier());
         } else {
-            throw new ParseException("please setting the dialect name");
+            throw new ParseException("please set the dialect name");
         }
         CommandOptionsContext commandOptionsContext = ctx.commandOptions();
         StringLiteral stringLiteral = (StringLiteral)visit(commandOptionsContext.string());

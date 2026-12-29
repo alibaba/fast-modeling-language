@@ -3,7 +3,7 @@
 # Fast Modeling Language[![Java CI with Maven](https://github.com/alibaba/fast-modeling-language/actions/workflows/maven.yml/badge.svg?branch=main)](https://github.com/alibaba/fast-modeling-language/actions/workflows/maven.yml)
 
 
-FML(Fast Modeling Language) is a SQL-like language designed for Dimensional Modeling. It is an attempt for fast modeling follows the “Kimball
+FML(Fast Modeling Language) is a SQL-like language designed for Dimensional Modeling. It is an attempt at fast modeling that follows the “Kimball
 Dimensional Modeling Techniques Theory” and the “Alibaba’s OneData Theory.“ FML inherits many features from the SQL. For example, the FML studied and
 consulted the standard DDL syntax when creating a model, and extensions upon it. While designing a model, you no longer have to care about the
 specific rules for different kinds of big data engines. The FML Transformer will convert your models into a SQL syntax, which can be read directly by
@@ -11,14 +11,14 @@ a certain kind of engine.
 
 ### Features
 
-- A SQL-like language specially designed dimensional modeling.
+- A SQL-like language specially designed for dimensional modeling.
 - Supports syntax definition in the process of data warehouse establishment, such as: Data Warehouse Planning, Fields Standards, Code Tables, Data
   Indicators.
-- Build with Java, you can build models easily with the Syntax Nodes Construct API.
-- Transforms models into varies syntax with the Transform API for common engines, such as: Hive, Hologres, Mysql.
+- Built with Java, you can build models easily with the Syntax Nodes Construct API.
+- Transforms models into various syntaxes with the Transform API for common engines, such as: Hive, Hologres, Mysql.
 - Supports JDBC Driver mode, interact with the model engine.
 
-Relation Document(Continuously updating): https://alibaba.github.io/fast-modeling-language/
+Related Documents (continuously updated): https://alibaba.github.io/fast-modeling-language/
 
 ### Parser Example
 
@@ -79,14 +79,14 @@ mvn clean package -DskipTests # this will take up to 10 minutes
 ## Develop FML
 
 IntelliJ IDEA is recommended for the FML Java project. We provide IntelliJ IDEA to developers who would like to commit to the FML code base.
-Developer’s IDE need to support at least:
+Developers’ IDEs need to support at least:
 
 - Java project development
 - Support Maven
 
-IntelliJ IDEA IntelliJ IDEA Plugins
+IntelliJ IDEA Plugins
 
-- IntelliJ地址: https://www.jetbrains.com/idea/
+- IntelliJ IDEA: https://www.jetbrains.com/idea/
 - IntelliJ ANTLR: https://plugins.jetbrains.com/plugin/7358-antlr-v4
 - Code style template: docs/Alibaba_CodeStyle.xml
 - ErrorProne: https://errorprone.info/docs/installation
@@ -97,7 +97,7 @@ The `fastmodel-ide-open` web service (default port 7001) does not provide built-
 
 ## Documentation
 
-FML文档可The introduction and guide of the FML can be found under the `doc/` directory, the docs is managed with the Docsify, to learn more about it: docsify quickstart
+The introduction and guide of the FML can be found under the `docs/` directory, the docs are managed with the Docsify, to learn more about it: docsify quickstart
 
 - Run locally: `docsify serve docs`
 - Then visit http://localhost:3000

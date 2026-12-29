@@ -281,7 +281,7 @@ public class FastModelEngineConnection implements Connection {
     @Override
     public boolean isValid(int timeout) throws SQLException {
         if (timeout < 0) {
-            throw new SQLException("Timeout value mustn't be less 0");
+            throw new SQLException("Timeout value mustn't be less than 0");
         }
         if (isClosed()) {
             return false;

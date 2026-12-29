@@ -719,7 +719,7 @@ public interface IAstVisitor<R, C> {
     }
 
     /**
-     * visit exisit predicate
+     * visit exists predicate
      *
      * @param existsPredicate
      * @param context

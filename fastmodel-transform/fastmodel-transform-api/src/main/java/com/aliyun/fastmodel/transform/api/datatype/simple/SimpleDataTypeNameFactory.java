@@ -41,7 +41,7 @@ public class SimpleDataTypeNameFactory  {
                 SimpleDataTypeName convert = simpleDataTypeNameConverter.convert(dataTypeName);
                 return convert;
             } catch (Exception ignore) {
-                //ignore excepton when unknown dataTypeName
+                //ignore exception when unknown dataTypeName
                 continue;
             }
         }

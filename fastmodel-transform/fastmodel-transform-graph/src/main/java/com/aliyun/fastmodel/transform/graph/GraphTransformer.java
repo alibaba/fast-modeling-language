@@ -47,7 +47,7 @@ public class GraphTransformer implements Transformer<BaseStatement> {
     @Override
     public DialectNode transform(BaseStatement source, TransformContext context) {
         boolean notCompositeStatement = source instanceof CompositeStatement;
-        //convert to composite statment
+        //convert to composite statement
         CompositeStatement compositeStatement = null;
         if (!notCompositeStatement) {
             compositeStatement = new CompositeStatement(Lists.newArrayList(source));

@@ -38,7 +38,7 @@ export default class DiagnosticsAdapter {
     private async validate(resource: monaco.Uri): Promise<void> {
         // get the worker proxy
         const worker = await this.worker(resource)
-        // call the validate methode proxy from the langaueg service and get errors
+        // call the validate method proxy from the language service and get errors
         const errorMarkers = await worker.doValidation();
         // get the current model(editor or file) which is only one
         const model = monaco.editor.getModel(resource);

@@ -62,7 +62,7 @@ public class NodeCompareFactory {
                                        String before, String after, CompareContext context) {
         NodeCompare nodeCompare = maps.get(dialectMeta.toString());
         if (nodeCompare == null) {
-            throw new UnsupportedOperationException("unsupport the dialect diff:" + dialectMeta);
+            throw new UnsupportedOperationException("unsupported dialect diff:" + dialectMeta);
         }
         return nodeCompare.compareResult(new DialectNode(before), new DialectNode(after), context);
     }

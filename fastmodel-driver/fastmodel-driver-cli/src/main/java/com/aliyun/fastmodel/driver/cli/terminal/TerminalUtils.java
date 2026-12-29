@@ -26,7 +26,7 @@ import org.jline.terminal.TerminalBuilder;
 import static com.google.common.base.Preconditions.checkState;
 
 /**
- * common teminal utils
+ * common terminal utils
  *
  * @author panguanjing
  */
